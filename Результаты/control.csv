@@ -1,0 +1,14 @@
+time_s,event,id,tenant,detail
+700,unauthorized,2,3,
+700.04,start_inference,0,1,0
+700.04,start_inference,1,2,0
+702,inference_ok,0,1,0
+702,timeout_running,1,2,
+702,timeout_waiting,8,3,
+702,start_inference,3,4,0
+702.2,inference_ok,3,4,0
+800,training_overflow,6,1,
+800,start_training,4,1,
+811,rejected,4,1,0
+811,start_training,5,1,
+822,published,5,1,1
